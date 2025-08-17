@@ -1,0 +1,25 @@
+SERVICE APPOINTMENT CONFIRMATION
+
+Dear {{name}},
+
+Thank you for scheduling a service appointment with SpeedMotors Automobiles. We have received your request and are looking forward to serving you.
+
+APPOINTMENT DETAILS:
+- Service: {{serviceType}}
+- Date: {{date}}
+- Time: {{time}}
+- Additional Notes: {{notes}}
+
+If you need to make any changes to your appointment, please contact our service department at (555) 123-4567 or reply to this email.
+
+We recommend arriving 10 minutes before your scheduled appointment time. Our service center is located at 123 Auto Drive, Cartown, CT 12345.
+
+To confirm your appointment, please visit: {{confirmationLink}}
+
+Thank you for choosing SpeedMotors Automobiles for your automotive service needs.
+
+Best regards,
+The SpeedMotors Service Team
+
+© 2023 SpeedMotors Automobiles. All rights reserved.
+123 Auto Drive, Cartown, CT 12345 | (555) 123-4567
